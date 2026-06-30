@@ -1,0 +1,72 @@
+{
+  "metrics": [
+    {
+      "id": "15e89f895b482f9b84ba7274ed18a106",
+      "metric_name": "DriftedColumnsCount(drift_share=0.5)",
+      "config": {
+        "type": "evidently:metric_v2:DriftedColumnsCount",
+        "drift_share": 0.5
+      },
+      "value": {
+        "count": 5.0,
+        "share": 1.0
+      }
+    },
+    {
+      "id": "800fa57204ee46a9552a7a0ce61b48fa",
+      "metric_name": "ValueDrift(column=transaction_amount,method=Wasserstein distance (normed),threshold=0.1)",
+      "config": {
+        "type": "evidently:metric_v2:ValueDrift",
+        "column": "transaction_amount",
+        "method": "Wasserstein distance (normed)",
+        "threshold": 0.1
+      },
+      "value": 4.5141666920273655
+    },
+    {
+      "id": "b5c029001e59abe1624c737aa2a30640",
+      "metric_name": "ValueDrift(column=days_since_last_transaction,method=Wasserstein distance (normed),threshold=0.1)",
+      "config": {
+        "type": "evidently:metric_v2:ValueDrift",
+        "column": "days_since_last_transaction",
+        "method": "Wasserstein distance (normed)",
+        "threshold": 0.1
+      },
+      "value": 0.8049252636225033
+    },
+    {
+      "id": "4a8a43277c0dae7c1ac59c543be83f65",
+      "metric_name": "ValueDrift(column=customer_age,method=Wasserstein distance (normed),threshold=0.1)",
+      "config": {
+        "type": "evidently:metric_v2:ValueDrift",
+        "column": "customer_age",
+        "method": "Wasserstein distance (normed)",
+        "threshold": 0.1
+      },
+      "value": 1.379204797002948
+    },
+    {
+      "id": "45165fc405643eedc205c2317d1922b1",
+      "metric_name": "ValueDrift(column=num_transactions_last_7days,method=Wasserstein distance (normed),threshold=0.1)",
+      "config": {
+        "type": "evidently:metric_v2:ValueDrift",
+        "column": "num_transactions_last_7days",
+        "method": "Wasserstein distance (normed)",
+        "threshold": 0.1
+      },
+      "value": 6.716320825955422
+    },
+    {
+      "id": "cdee6635fc242722a4856d88178c9191",
+      "metric_name": "ValueDrift(column=transaction_hour,method=Jensen-Shannon distance,threshold=0.1)",
+      "config": {
+        "type": "evidently:metric_v2:ValueDrift",
+        "column": "transaction_hour",
+        "method": "Jensen-Shannon distance",
+        "threshold": 0.1
+      },
+      "value": 0.6173631435226711
+    }
+  ],
+  "tests": []
+}

@@ -1,0 +1,8 @@
+scikit-learn
+pandas
+numpy
+fastapi
+uvicorn
+mlflow
+prefect
+evidently
